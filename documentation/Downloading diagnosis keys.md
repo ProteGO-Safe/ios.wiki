@@ -2,12 +2,12 @@ A regularly scheduled background task is executed to download files with batch o
 
 Steps:
 - The app gets a list of available Diagnosis Keys (`index.txt`) files from CDN:
-  - Moya Target endpoint: [`case get`](/ProteGO-Safe/ios/safesafe/Networking/ExposureKeysTarget.swift)
-  - Service function: [`DiagnosisKeysDownloadServiceProtocol.download() -> Promise<[URL]>`](/ProteGO-Safe/ios/safesafe/Services/ExposureNotification/DiagnosisKeysDownloadService.swift)
+  - Moya Target endpoint: [`case get`](/ProteGO-Safe/ios/tree/master/safesafe/Networking/ExposureKeysTarget.swift)
+  - Service function: [`DiagnosisKeysDownloadServiceProtocol.download() -> Promise<[URL]>`](/ProteGO-Safe/ios/tree/master/safesafe/Services/ExposureNotification/DiagnosisKeysDownloadService.swift)
 - Only files with the timestamp older than the latest successfully provided to analyze batch are selected for download
 - Files are downloaded over HTTPS protocol to internal device storage
-  - Moya Target endpoint: [`case download(fileName: String, destination: DownloadDestination)`](/ProteGO-Safe/ios/safesafe/Networking/ExposureKeysTarget.swift)
-  - Service function: [`DiagnosisKeysDownloadService.downloadFiles(withNames names: [String], keysDirectoryURL: URL) -> Promise<[URL]>`](/ProteGO-Safe/ios/safesafe/Services/ExposureNotification/DiagnosisKeysDownloadService.swift)
+  - Moya Target endpoint: [`case download(fileName: String, destination: DownloadDestination)`](/ProteGO-Safe/ios/tree/master/safesafe/Networking/ExposureKeysTarget.swift)
+  - Service function: [`DiagnosisKeysDownloadService.downloadFiles(withNames names: [String], keysDirectoryURL: URL) -> Promise<[URL]>`](/ProteGO-Safe/ios/tree/master/safesafe/Services/ExposureNotification/DiagnosisKeysDownloadService.swift)
 - Downloaded zip archives are decompressed to provide flat array of URL pairs: 
   - `export.bin` - the binary containing Diagnosis Keys
   - `export.sig` - the raw signature and information needed for verification

@@ -3,10 +3,10 @@ When Exposure Notification Framework finishes comparing diagnosis keys with keys
 Steps:
 
 - Start by detecting exposures.
-    - Service method: [ExposureService.detectExposures()](/ProteGO-Safe/ios/safesafe/Services/ExposureNotification/ExposureService.swift)
+    - Service method: [ExposureService.detectExposures()](/ProteGO-Safe/ios/tree/master/safesafe/Services/ExposureNotification/ExposureService.swift)
 - The list of **Exposure** objects is provided, based on list of **ENExposureDetectionSummary** objects.
 - The app saves every exposure information to **encrypted** database with **only** the following data:
   - Day level resolution that the exposure occurred
   - Length of exposure (value is stored in seconds)
   - The total risk score calculated for the exposure
-    - Service method: [ExposureSummaryService.getExposureSummary()](/ProteGO-Safe/ios/safesafe/Services/ExposureNotification/ExposureSummaryService.swift)
+    - Service method: [ExposureSummaryService.getExposureSummary()](/ProteGO-Safe/ios/tree/master/safesafe/Services/ExposureNotification/ExposureSummaryService.swift)
