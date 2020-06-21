@@ -1,4 +1,5 @@
-iOS Documentation v4 rc2 (In progress)
+iOS Documentation
+- [README](https://github.com/ProteGO-Safe/ios/blob/master/README.md)
 - [Controlling exposure notification](https://github.com/ProteGO-Safe/ios/wiki/Controlling-exposure-notification)
 - [Receiving exposures information](https://github.com/ProteGO-Safe/ios/wiki/Receiving-exposures-documentation)
 - [Providing diagnosis keys](https://github.com/ProteGO-Safe/ios/wiki/Providing-diagnosis-keys)
